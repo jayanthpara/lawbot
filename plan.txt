@@ -1,0 +1,11 @@
+Frontend (Chat UI)
+     ↓
+Backend API (Node / Python)
+     ↓
+NLP + Classification Engine
+     ↓
+Decision & Recommendation Engine
+     ↓
+Legal Knowledge Base
+     ↓
+Response Generator
